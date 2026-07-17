@@ -1,0 +1,20 @@
+[
+    {
+        "id": "L001",
+        "name": "Tân",
+        "email": "ductan365@gmail.com",
+        "phone": "0823862839",
+        "course": "design",
+        "message": "giá khoá học",
+        "created_at": "2026-07-17 05:11:46"
+    },
+    {
+        "id": "L002",
+        "name": "Minh",
+        "email": "minh@Gmail.com",
+        "phone": "0834614612",
+        "course": "design",
+        "message": "a",
+        "created_at": "2026-07-17 05:13:08"
+    }
+]
